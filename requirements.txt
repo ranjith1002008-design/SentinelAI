@@ -1,0 +1,5 @@
+rich>=13.7.0,<15
+requests>=2.32.0,<3
+python-dotenv>=1.0.1,<2
+openai>=1.30.0,<3
+pytest>=8.0.0,<10
