@@ -5,7 +5,7 @@ Thanks for helping improve SentinelAI! This guide keeps contributions smooth.
 ## Getting started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SentinelAI.git
+git clone https://github.com/ranjith1002008/SentinelAI.git
 cd SentinelAI
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
